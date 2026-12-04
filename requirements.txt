@@ -1,0 +1,5 @@
+# 작성: 2026-12-04 17:06
+PySide6>=6.7
+Pillow>=10.0
+pytest>=8.0
+pyinstaller>=6.0

@@ -1,0 +1,5 @@
+# 작성: 2026-12-04 17:44
+# build.bat은 cmd용으로 CP949 + CRLF가 필요: 저장소에는 UTF-8로 두고(GitHub에서 한글이 보이게) 체크아웃할 때 변환
+*.bat text working-tree-encoding=cp949 eol=crlf
+*.py text eol=lf
+*.md text eol=lf
